@@ -254,7 +254,7 @@ async function dbBatchAppendRows(rowsArray) {
   const id = DATABASE_SHEET_ID;
   if (!id) throw new Error('DATABASE_SHEET_ID non configurato.');
   if (!rowsArray.length) return null;
-  const url = `https://sheets.googleapis.com/v4/spreadsheets/${id}/values/${encodeURIComponent(DB_SHEET_NAME)}:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`;
+  const url = `https://sheets.googleapis.com/v4/spreadsheets/${id}/values/${encodeURIComponent(DB_SHEET_NAME + '!A:M')}:append?valueInputOption=RAW&insertDataOption=INSERT_ROWS`;
   const r = await apiFetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
