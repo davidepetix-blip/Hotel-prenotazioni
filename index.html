@@ -908,7 +908,7 @@ body { font-family: 'IBM Plex Sans', sans-serif; background: var(--bg); color: v
   <button onclick="closeMoreMenu();apriEsportaElencoMensile()"><span class="mm-icon">📋</span>Esporta elenco mensile</button>
   <div class="mm-sep"></div>
   <button onclick="closeMoreMenu();openClientiPanel()"><span class="mm-icon">👥</span>Anagrafica clienti</button>
-  <button id="moreEmailItem" onclick="closeMoreMenu();openEmailPanel()" style="display:none"><span class="mm-icon">📨</span>Richieste</button>
+  <button id="moreEmailItem" onclick="closeMoreMenu();openEmailPanel()" style="display:none;position:relative"><span class="mm-icon">📨</span>Richieste<span id="emailBadge" style="display:none;position:absolute;top:2px;right:8px;background:var(--danger,#e5484d);color:#fff;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:9px;min-width:14px;text-align:center"></span></button>
   <div class="mm-sep"></div>
   <button onclick="closeMoreMenu();openModal()"><span class="mm-icon">➕</span>Nuova prenotazione</button>
 </div>

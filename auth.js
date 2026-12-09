@@ -181,6 +181,11 @@ async function onLoginSuccess() {
   // completasse — checkW() viene richiamata qui per correggerle.
   if (typeof checkW === 'function') checkW();
 
+  // Conteggio richieste (sito + Inspiring Tours) in attesa, per il
+  // pallino sul menu "Richieste" — una sola volta per login, non ad
+  // ogni resize.
+  if (typeof aggiornaBadgeRichieste === 'function') aggiornaBadgeRichieste();
+
   // ── Step 4: caricamento principale ──────────────────────────────
   if (typeof loadFromSheets === 'function') await loadFromSheets();
 }
