@@ -124,6 +124,11 @@ const ROOMS = [
   {id:'giuliaC',   name:'Giulia C',        g:'Appartamenti'},
   {id:'giuliaD',   name:'Giulia D',        g:'Appartamenti'},
   {id:'giuliaE',   name:'Giulia E',        g:'Appartamenti'},
+  {id:'diazPtA',   name:'Diaz PT A',       g:'Appartamenti'},
+  {id:'rapisardiB',name:'Rapisardi B',     g:'Appartamenti'},
+  {id:'diazC',     name:'Diaz C',          g:'Appartamenti'},
+  {id:'diazD',     name:'Diaz D',          g:'Appartamenti'},
+  {id:'diazE',     name:'Diaz E',          g:'Appartamenti'},
 ];
 
 const PALETTE = [
@@ -194,6 +199,11 @@ const ROOM_DEFAULTS = {
   giuliaC:  {maxGuests:4,allowedBeds:['m','ms','s','c']},
   giuliaD:  {maxGuests:4,allowedBeds:['m','ms','s','c']},
   giuliaE:  {maxGuests:4,allowedBeds:['m','ms','s','c']},
+  diazPtA:   {maxGuests:3,allowedBeds:['m','ms','s','c']},
+  rapisardiB:{maxGuests:3,allowedBeds:['m','ms','s','c']},
+  diazC:     {maxGuests:3,allowedBeds:['m','ms','s','c']},
+  diazD:     {maxGuests:3,allowedBeds:['m','ms','s','c']},
+  diazE:     {maxGuests:3,allowedBeds:['m','ms','s','c']},
 };
 
 // ═══════════════════════════════════════════════════════════════════
